@@ -393,8 +393,9 @@
           <div class="step-box step-b">
             <div class="step-badge">Bước (b) — BÀI GIẢNG CHI TIẾT &amp; CÂU PHÁT BIỂU SONG NGỮ B2</div>
             <p>${mod.lecture.summaryVi}</p>
+            ${(((window.LESSON_EN || {})[mod.id]) || {}).summaryEn ? `<div style="color:var(--teal-dark);font-weight:700;margin-top:4px;">🗣️ ${B().escapeHTML((((window.LESSON_EN || {})[mod.id]) || {}).summaryEn)}</div>` : ""}
             <ul class="keypoint-list">
-              ${mod.lecture.bulletsVi.map((b) => `<li>${b}</li>`).join("")}
+              ${mod.lecture.bulletsVi.map((b, i) => { const en = ((((window.LESSON_EN || {})[mod.id]) || {}).bulletsEn || [])[i]; return `<li>${b}${en ? `<div style="color:var(--teal-dark);font-weight:700;margin-top:4px;">🗣️ ${B().escapeHTML(en)}</div>` : ""}</li>`; }).join("")}
             </ul>
 
             <div class="key-en-box">
@@ -406,10 +407,15 @@
               <button class="btn btn-teal btn-sm" id="mod-speak-en">🔊 Nghe</button>
             </div>
 
+            ${((((window.LESSON_EN || {})[mod.id]) || {}).extra || []).length ? `
+            <h4 style="margin:14px 0 6px;">🎙️ Thầy nói thêm trong buổi học (nói được bằng tiếng Anh)</h4>
+            <ul class="keypoint-list">${(((window.LESSON_EN || {})[mod.id]) || {}).extra.map((x) => `<li><strong style="color:var(--teal-dark);">🗣️ ${B().escapeHTML(x.en)}</strong><div>${B().escapeHTML(x.vi)}</div><div class="muted small-text">Ví dụ: <em>${B().escapeHTML(x.exEn || "")}</em><br>${B().escapeHTML(x.exVi || "")}</div></li>`).join("")}</ul>` : ""}
+
             ${window.renderV3ModuleBilingualBox ? window.renderV3ModuleBilingualBox(mod.id) : ""}
 
             <div class="info-banner info-gold" style="margin-top:12px;">
-              <strong>🏫 Liên hệ nhanh lớp 6 / Đề tài của chị (Tiếng Việt):</strong> ${mod.lecture.grade6Example}
+              <strong>🏫 Liên hệ nhanh lớp 6 / Đề tài của chị </strong> ${mod.lecture.grade6Example}
+              ${(((window.LESSON_EN || {})[mod.id]) || {}).grade6En ? `<div style="color:var(--teal-dark);font-weight:700;margin-top:4px;">🗣️ ${B().escapeHTML((((window.LESSON_EN || {})[mod.id]) || {}).grade6En)}</div>` : ""}
             </div>
 
             ${renderDiagramHTML(mod.lecture.diagram)}
