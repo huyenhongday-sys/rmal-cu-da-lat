@@ -1,0 +1,16 @@
+{
+  "name": "RMAL Cú Đà Lạt v3 — Song ngữ B2 & Bảo vệ 27/12",
+  "short_name": "RMAL Cú",
+  "description": "Ứng dụng học tập song ngữ B2 thực chiến trên lớp & luyện bảo vệ đề cương RMAL (ĐH Đà Lạt)",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#faf6ef",
+  "theme_color": "#1f5f5b",
+  "icons": [
+    {
+      "src": "assets/owl-wave.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

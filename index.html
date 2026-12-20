@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>RMAL Cú Đà Lạt v3 — Song ngữ B2 trên lớp &amp; Bảo vệ 27/12</title>
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="RMAL Cú" />
+  <link rel="apple-touch-icon" href="assets/owl-wave.png" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- TOP HEADER (Desktop + Mobile compact) -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <button class="brand-btn" data-screen="home" aria-label="Về trang chủ RMAL Cú Đà Lạt">
+        <span class="brand-owl img-slot" data-fallback="🦉">
+          <img src="assets/owl-wave.png" alt="Cú Đà Lạt" class="asset-img" />
+        </span>
+        <span class="brand-text">
+          <strong>RMAL Cú Đà Lạt</strong>
+          <small>ĐH Đà Lạt • Fall 2026</small>
+        </span>
+      </button>
+
+      <nav class="desktop-nav" aria-label="Điều hướng chính">
+        <button class="nav-pill active" data-screen="home">Hôm nay</button>
+        <button class="nav-pill nav-pill-live" data-screen="live">⚡ Phát biểu &amp; Kho</button>
+        <button class="nav-pill" data-screen="learn">Học bài</button>
+        <button class="nav-pill" data-screen="seminar">Seminar</button>
+        <button class="nav-pill" data-screen="studio">Tự hỏi</button>
+        <button class="nav-pill" data-screen="climb">Leo đỉnh</button>
+        <button class="nav-pill" data-screen="map">Bản đồ</button>
+        <button class="nav-pill" data-screen="ear">Luyện tai</button>
+        <button class="nav-pill" data-screen="cards">Thẻ nhớ</button>
+        <button class="nav-pill" data-screen="detective">Thám tử</button>
+        <button class="nav-pill" data-screen="stage">Bảo vệ</button>
+        <button class="nav-pill" data-screen="circle">Nhận xét</button>
+      </nav>
+
+      <div class="topbar-actions">
+        <button id="btn-toggle-classmode" class="btn btn-outline btn-sm classmode-toggle" title="Bật khi ngồi trên lớp để mở khoá ngay 100% đáp án &amp; câu tiếng Anh B2">⚡ Trên lớp: TẮT</button>
+        <button id="btn-open-notebook" class="btn btn-teal btn-sm">📓 Sổ ghi</button>
+        <button id="btn-ask-claude" class="btn btn-outline btn-sm">Hỏi thêm Claude</button>
+        <button id="btn-why-method" class="btn btn-ghost btn-sm" title="Cơ sở khoa học của cách học">Vì sao học kiểu này?</button>
+        <button id="btn-backup" class="btn btn-outline btn-sm" title="Xuất hoặc nhập tiến độ JSON">Lưu / Nhập</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT CONTAINER -->
+  <main id="app-main" class="app-main">
+    <!-- ============ SCREEN 0: HÔM NAY ============ -->
+    <section id="screen-home" class="screen active" aria-labelledby="home-title">
+      <!-- Hero 16:9 (1/3 trái đặt tiêu đề & nút chính) -->
+      <div class="hero-card">
+        <img src="assets/hero.png" alt="RMAL Cú Đà Lạt" class="hero-bg-img asset-img" data-hide-on-err="true" />
+        <div class="hero-overlay">
+          <div class="hero-left">
+            <div class="hero-kicker">
+              <span id="home-today-badge" class="badge badge-gold">Hôm nay</span>
+              <span id="home-streak-badge" class="badge badge-coral">🔥 0 ngày liên tiếp</span>
+            </div>
+            <h1 id="home-title">Chào Pinky!</h1>
+            <p class="hero-sub">Mỗi tối một chút thôi — nhớ sâu, nghe kịp, nói tự tin từ bài lớp 6 của chính chị.</p>
+            <div class="hero-cta-row">
+              <button id="btn-start-15m" class="btn btn-coral btn-lg">
+                ▶ Bắt đầu 15 phút
+              </button>
+              <label class="busy-switch" for="toggle-busy-mode">
+                <input type="checkbox" id="toggle-busy-mode" />
+                <span class="switch-track"></span>
+                <span class="switch-label">Ngày bận 15 phút</span>
+              </label>
+            </div>
+            <p class="hero-flow-hint">Lộ trình 15 phút: <strong>5 thẻ đến hạn</strong> → <strong>3 câu nghe</strong> → <strong>1 câu hỏi đáp</strong></p>
+          </div>
+          <div class="hero-mascot img-slot" data-fallback="🦉">
+            <img src="assets/owl-wave.png" alt="Cú Đà Lạt vẫy chào" class="asset-img" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Live Classroom Banner -->
+      <div class="v3-home-strip">
+        <div>
+          <strong>⚡ Thực chiến Trên Lớp &amp; Bảo vệ 27/12 (Song ngữ Anh B2 ⇄ Việt):</strong>
+          <span>75 thẻ trả lời thầy + ví dụ Lớp 6 tiếng Anh B2 + Kho lưu trữ đáp án đủ 10 buổi, mở xem 1 chạm không cần gõ đoán trước!</span>
+        </div>
+        <button class="btn btn-coral" data-goto-live="1" type="button">⚡ Mở Phao Phát Biểu &amp; Kho 15 Buổi →</button>
+      </div>
+      <!-- Countdown Strip -->
+      <button id="btn-go-learn-main" class="btn btn-coral btn-lg full-w go-learn">📖 Học một bài: đoán trước, đọc mẩu ngắn, nhớ lại</button>
+      <div class="card climb-mini" id="home-climb-banner"></div>
+      <div class="countdown-grid" id="home-countdowns"></div>
+
+      <!-- Today's Checklist + Schedule Switcher -->
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h2 id="home-plan-heading">Việc hôm nay</h2>
+            <p id="home-plan-focus" class="muted"></p>
+          </div>
+          <div class="day-switcher">
+            <label for="home-day-select" class="sr-only">Chọn ngày trong lịch</label>
+            <select id="home-day-select" class="select-input"></select>
+          </div>
+        </div>
+        <div id="home-busy-banner" class="info-banner info-gold hidden">
+          ⚡ Đang bật chế độ <strong>Ngày bận 15 phút</strong> — chỉ giữ việc nhỏ nhất để giữ chuỗi mà không mệt!
+        </div>
+        <ul id="home-task-list" class="checklist"></ul>
+      </div>
+
+      <!-- 6 Rooms 1-tap Grid -->
+      <div class="section-header">
+        <h2>6 phòng luyện RMAL</h2>
+        <span class="muted">Chạm 1 lần để vào thẳng</span>
+      </div>
+      <div class="rooms-grid" id="home-rooms-grid"></div>
+
+      <!-- Bottom of Home: Hạn & Điểm + Công cụ đếm từ Abstract -->
+      <div class="card" id="home-deadlines-card">
+        <div class="card-head">
+          <div>
+            <h2>Hạn nộp &amp; Tỷ trọng điểm</h2>
+            <p class="muted">Môn RMAL — ĐH Đà Lạt • TS. Huỳnh Quang Minh</p>
+          </div>
+          <span class="badge badge-teal">LAD 20% đã xong ✓</span>
+        </div>
+
+        <div class="two-col">
+          <div>
+            <h3 class="subhead">Bảng tỷ trọng điểm</h3>
+            <div class="table-wrap">
+              <table class="clean-table" id="grades-table">
+                <thead>
+                  <tr><th>Hạng mục</th><th>Điểm</th><th>Trạng thái</th></tr>
+                </thead>
+                <tbody></tbody>
+              </table>
+            </div>
+            <div class="hierarchy-box">
+              <strong>Thứ bậc nguồn khi đối chiếu:</strong>
+              <ul id="source-hierarchy-list"></ul>
+            </div>
+          </div>
+
+          <div>
+            <h3 class="subhead">Lịch hạn nộp (ghi rõ chỗ mâu thuẫn)</h3>
+            <div id="deadlines-list" class="deadline-stack"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Abstract Word Counter & Rubric 3 Checklist -->
+      <div class="card" id="home-abstract-card">
+        <div class="card-head">
+          <div>
+            <h2>Công cụ đếm từ Abstract (≤ 250 từ) &amp; Rubric 3</h2>
+            <p class="muted">Dán bản nháp của chị để kiểm tra số từ và rà đủ 5 phần cốt lõi</p>
+          </div>
+          <div id="abstract-word-pill" class="word-pill">0 / 250 từ</div>
+        </div>
+
+        <div class="two-col">
+          <div>
+            <label for="abstract-textarea" class="field-label">Bản nháp Abstract của chị (tự lưu trên máy):</label>
+            <textarea id="abstract-textarea" class="text-area" rows="9" placeholder="Dán hoặc gõ bản Abstract tiếng Anh của chị tại đây để đếm từ..."></textarea>
+            <div class="abstract-meta">
+              <span id="abstract-stats" class="muted">0 từ • 0 câu • 0 ký tự</span>
+              <button id="btn-clear-abstract" class="btn btn-ghost btn-sm">Xoá nháp</button>
+            </div>
+          </div>
+          <div>
+            <h3 class="subhead">Checklist 5 phần Rubric 3</h3>
+            <ul id="rubric3-checklist" class="checklist compact"></ul>
+            <div class="proposal-mini-card">
+              <strong>Đề tài của chị:</strong>
+              <p id="proposal-title-ref"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SCREEN 1: BẢN ĐỒ TRƯỚC BUỔI ============ -->
+    <section id="screen-map" class="screen" aria-labelledby="map-title">
+      <div class="room-banner">
+        <div class="room-icon img-slot" data-fallback="🗺️">
+          <img src="assets/ic-map.png" alt="Bản đồ trước buổi" class="asset-img" />
+        </div>
+        <div>
+          <h1 id="map-title">Bản đồ trước buổi</h1>
+          <p class="muted">Đọc 3 phút trước giờ học • Đoán trước • Ghi mốc nghe lạc • Đổ não 5 ý sau buổi</p>
+        </div>
+      </div>
+
+      <div id="map-class-tabs" class="pill-scroll" role="tablist" aria-label="Chọn buổi học"></div>
+      <div id="map-content"></div>
+    </section>
+
+    <!-- ============ SCREEN 2: LUYỆN TAI ============ -->
+    <section id="screen-ear" class="screen" aria-labelledby="ear-title">
+      <div class="room-banner">
+        <div class="room-icon img-slot" data-fallback="🎧">
+          <img src="assets/ic-ear.png" alt="Luyện tai" class="asset-img" />
+        </div>
+        <div>
+          <h1 id="ear-title">Luyện tai học thuật</h1>
+          <p class="muted">Bắt từ khoá • Hiểu câu hỏi seminar của thầy • Nghe đoạn giảng 4–6 câu</p>
+        </div>
+      </div>
+
+      <!-- Audio Controls Bar -->
+      <div class="card audio-controls-card">
+        <div class="audio-controls-grid">
+          <div>
+            <label for="voice-select" class="field-label">Giọng máy dự phòng (câu trong bài đã có giọng AI):</label>
+            <select id="voice-select" class="select-input full-w"></select>
+          </div>
+          <div>
+            <span class="field-label">Tốc độ nói:</span>
+            <div id="speed-pills" class="pill-group">
+              <button class="pill-btn" data-speed="0.75">0.75×</button>
+              <button class="pill-btn" data-speed="0.9">0.9×</button>
+              <button class="pill-btn active" data-speed="1">1.0×</button>
+              <button class="pill-btn" data-speed="1.15">1.15×</button>
+            </div>
+          </div>
+        </div>
+        <div id="ear-tts-warning" class="info-banner info-coral hidden">
+          Trình duyệt này không hỗ trợ speechSynthesis (đọc giọng nói tự động). Chị vẫn có thể xem câu và luyện đầy đủ bài tập bên dưới!
+        </div>
+        <div id="ear-levelup-banner" class="info-banner info-gold hidden"></div>
+      </div>
+
+      <!-- Mode Switcher Tabs -->
+      <div class="tab-bar" id="ear-mode-tabs">
+        <button class="tab-btn active" data-ear-mode="cloze">a) Nghe từ khoá (36)</button>
+        <button class="tab-btn" data-ear-mode="question">b) Thầy hỏi gì? (30)</button>
+        <button class="tab-btn" data-ear-mode="lecture">c) Đoạn giảng ngắn (8)</button>
+      </div>
+
+      <div id="ear-workspace"></div>
+
+      <!-- Listening Progress Mini Chart -->
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h3>Biểu đồ tiến bộ Luyện tai</h3>
+            <p class="muted" id="ear-stats-summary">Chưa có lượt luyện nào — bắt đầu vài câu ngay nhé!</p>
+          </div>
+          <span class="badge badge-teal" id="ear-accuracy-badge">0%</span>
+        </div>
+        <div id="ear-chart-container" class="chart-wrap"></div>
+      </div>
+    </section>
+
+    <!-- ============ SCREEN 3: THẺ NHỚ ============ -->
+    <section id="screen-learn" class="screen" aria-label="Học một bài">
+      <h1>📖 Học một bài</h1>
+      <p class="muted">Đoán trước → đọc mẩu ngắn → nhớ lại → tự giải thích → tạo thẻ. Bôi đen chữ để ghi sổ hoặc nghe đọc.</p>
+      <div id="learn-hyper-banner"></div>
+      <div id="learn-class-tabs" class="tab-bar"></div>
+      <div id="learn-workspace"></div>
+    </section>
+    <section id="screen-seminar" class="screen" aria-label="Seminar Thầy Cú">
+      <h1>🦉 Seminar với thầy Cú</h1>
+      <p class="muted">Thầy Cú chỉ dò từ khoá, không chấm như người thật.</p>
+      <div id="seminar-workspace"></div>
+    </section>
+    <section id="screen-studio" class="screen" aria-label="Tự hỏi và dán bản ghi">
+      <h1>❓ Tự hỏi và dán bản ghi</h1>
+      <div id="studio-tabs" class="tab-bar">
+        <button class="tab-btn" data-studio-tab="questions">Câu hỏi của chị</button>
+        <button class="tab-btn" data-studio-tab="transcript">Dán Otter / slide</button>
+      </div>
+      <div id="studio-workspace"></div>
+    </section>
+    <section id="screen-climb" class="screen" aria-label="Leo đỉnh Langbiang">
+      <h1>🏔️ Leo đỉnh Langbiang</h1>
+      <div id="climb-workspace"></div>
+    </section>
+
+    <section id="screen-cards" class="screen" aria-labelledby="cards-title">
+      <div class="room-banner">
+        <div class="room-icon img-slot" data-fallback="🃏">
+          <img src="assets/ic-cards.png" alt="Thẻ nhớ" class="asset-img" />
+        </div>
+        <div>
+          <h1 id="cards-title">Thẻ nhớ giãn cách</h1>
+          <p><button id="btn-card-new" class="btn btn-coral btn-sm">+ Tự tạo thẻ</button> <button id="btn-card-bulk" class="btn btn-outline btn-sm">Dán danh sách</button></p>
+          <p class="muted">Thuật ngữ RMAL và thẻ của chị, có IPA giọng Anh &amp; ví dụ lớp 6 • Tự nhớ trước rồi mới lật</p>
+        </div>
+      </div>
+
+      <div class="card cards-toolbar">
+        <div class="toolbar-row">
+          <div class="toolbar-group">
+            <label for="cards-class-filter" class="field-label">Lọc theo buổi:</label>
+            <select id="cards-class-filter" class="select-input">
+              <option value="due">Đến hạn ôn hôm nay</option>
+              <option value="all">Tất cả thẻ</option>
+              <option value="1">Class 1 — Intro &amp; Ethics</option>
+              <option value="2">Class 2 — Paradigms &amp; RQs</option>
+              <option value="3">Class 3 — Quant &amp; Qual</option>
+              <option value="4">Class 4 — Experimental (Đề tài chị)</option>
+              <option value="5">Class 5 — Survey &amp; Sampling</option>
+              <option value="6">Class 6 — Case Study &amp; GT</option>
+              <option value="7">Class 7 — Ethnography</option>
+              <option value="8">Class 8 — DA &amp; Corpus</option>
+              <option value="9">Class 9 — Mixed Methods &amp; AR</option>
+              <option value="10">Class 10 — Systematic Reviews</option>
+              <option value="13">Class 13 — Bảo vệ 27/12 (Pinky #4)</option>
+              <option value="15">Class 15 &amp; Chốt FINAL 18/01/2027</option>
+            </select>
+          </div>
+          <div class="toolbar-group right-group">
+            <button id="btn-cards-view-toggle" class="btn btn-outline btn-sm">Xem danh sách tra cứu</button>
+          </div>
+        </div>
+        <div class="cards-kpi-row" id="cards-kpi-row"></div>
+      </div>
+
+      <div id="cards-study-area"></div>
+      <div id="cards-browse-area" class="hidden"></div>
+    </section>
+
+    <!-- ============ SCREEN 4: THÁM TỬ THIẾT KẾ ============ -->
+    <section id="screen-detective" class="screen" aria-labelledby="detective-title">
+      <div class="room-banner">
+        <div class="room-icon img-slot" data-fallback="🔍">
+          <img src="assets/ic-detective.png" alt="Thám tử thiết kế" class="asset-img" />
+        </div>
+        <div>
+          <h1 id="detective-title">Thám tử thiết kế</h1>
+          <p class="muted">32 tình huống lớp 6–9 đoán đúng thiết kế • 12 vụ bắt lỗi nói quá (overclaim)</p>
+        </div>
+      </div>
+
+      <div class="tab-bar" id="detective-tabs">
+        <button class="tab-btn active" data-det-mode="designs">Vòng 1: Đoán thiết kế (32)</button>
+        <button class="tab-btn" data-det-mode="overclaim">Vòng 2: Bắt lỗi nói quá (12)</button>
+      </div>
+
+      <div id="detective-workspace"></div>
+    </section>
+
+    <!-- ============ SCREEN 5: PHÒNG BẢO VỆ ============ -->
+    <section id="screen-stage" class="screen" aria-labelledby="stage-title">
+      <div class="room-banner">
+        <div class="room-icon img-slot" data-fallback="🎤">
+          <img src="assets/ic-stage.png" alt="Phòng bảo vệ" class="asset-img" />
+        </div>
+        <div>
+          <h1 id="stage-title">Phòng bảo vệ đề cương</h1>
+          <p class="muted">Hỏi-đáp 60 giây với Thầy Cú • Ghi âm tự nghe lại • Đồng hồ 15' (14 slide) &amp; Q&amp;A 10–15' • Bài nói 30 giây</p>
+        </div>
+      </div>
+
+      <div class="tab-bar" id="stage-tabs">
+        <button class="tab-btn active" data-stage-mode="qa">a) Hỏi đáp (21)</button>
+        <button class="tab-btn" data-stage-mode="record">b) Ghi âm</button>
+        <button class="tab-btn" data-stage-mode="timer">c) Đồng hồ 15' &amp; Q&amp;A</button>
+        <button class="tab-btn" data-stage-mode="script30">d) Bài nói 30 giây</button>
+      </div>
+
+      <div id="stage-workspace"></div>
+    </section>
+
+    <!-- ============ SCREEN 6: VÒNG NHẬN XÉT ============ -->
+    <section id="screen-circle" class="screen" aria-labelledby="circle-title">
+      <div class="room-banner">
+        <div class="room-icon img-slot" data-fallback="💬">
+          <img src="assets/ic-circle.png" alt="Vòng nhận xét" class="asset-img" />
+        </div>
+        <div>
+          <h1 id="circle-title">Vòng nhận xét W-L-S</h1>
+          <p class="muted">Nhận xét xây dựng 30–45 giây theo Rubric 5 — KHÔNG cần đặt câu hỏi làm khó bạn!</p>
+        </div>
+      </div>
+
+      <div id="circle-workspace"></div>
+    </section>
+
+    <!-- ============ SCREEN 7 (V3): PHÁT BIỂU SONG NGỮ B2 & KHO 15 BUỔI ============ -->
+    <section id="screen-live" class="screen" aria-labelledby="live-title">
+      <div class="room-banner">
+        <div class="room-icon img-slot" data-fallback="⚡">
+          <img src="assets/owl-cheer.png" alt="Phát biểu trên lớp" class="asset-img" />
+        </div>
+        <div style="flex:1;">
+          <h1 id="live-title">⚡ Phát biểu Song ngữ B2 &amp; Kho 15 Buổi</h1>
+          <p class="muted">Tra cứu 0.1 giây trên lớp • Đủ câu trả lời tiếng Anh B2 + Ví dụ Lớp 6 tiếng Anh B2 • Xem lại toàn bộ đáp án &amp; đồng bộ ĐT ↔ Laptop</p>
+        </div>
+      </div>
+      <div id="live-workspace"></div>
+    </section>
+  </main>
+
+  <!-- MOBILE BOTTOM NAVIGATION (1 chạm) -->
+  <nav class="mobile-nav" aria-label="Điều hướng di động">
+    <button class="mnav-btn active" data-screen="home">
+      <span class="mnav-ic">🏠</span><span>Hôm nay</span>
+    </button>
+    <button class="mnav-btn mnav-live" data-screen="live">
+      <span class="mnav-ic">⚡</span><span>Phát biểu</span>
+    </button>
+    <button class="mnav-btn" data-screen="learn">
+      <span class="mnav-ic">📖</span><span>Học</span>
+    </button>
+    <button class="mnav-btn" id="btn-mobile-more" type="button">
+      <span class="mnav-ic">☰</span><span>Thêm</span>
+    </button>
+    <button class="mnav-btn" data-screen="map">
+      <span class="mnav-ic">🗺️</span><span>Bản đồ</span>
+    </button>
+    <button class="mnav-btn" data-screen="ear">
+      <span class="mnav-ic">🎧</span><span>Tai</span>
+    </button>
+    <button class="mnav-btn" data-screen="cards">
+      <span class="mnav-ic">🃏</span><span>Thẻ</span>
+    </button>
+    <button class="mnav-btn" data-screen="stage">
+      <span class="mnav-ic">🎤</span><span>Bảo vệ</span>
+    </button>
+    <button class="mnav-btn" data-screen="circle">
+      <span class="mnav-ic">💬</span><span>W-L-S</span>
+    </button>
+  </nav>
+
+  <!-- ============ MODAL: GUIDED 15-MIN SESSION ============ -->
+  <div id="modal-15m" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="m15-title">
+    <div class="modal-backdrop" data-close-modal="modal-15m"></div>
+    <div class="modal-card modal-lg">
+      <div class="modal-head">
+        <div>
+          <h2 id="m15-title">Phiên 15 phút nhẹ nhàng</h2>
+          <p id="m15-subtitle" class="muted">Bước 1/3: 5 thẻ đến hạn</p>
+        </div>
+        <button class="icon-close-btn" data-close-modal="modal-15m" aria-label="Đóng">✕</button>
+      </div>
+      <div class="progress-bar-wrap">
+        <div id="m15-progress-fill" class="progress-bar-fill" style="width: 10%"></div>
+      </div>
+      <div id="m15-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- ============ MODAL: VÌ SAO HỌC KIỂU NÀY? ============ -->
+  <div id="modal-science" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="msci-title">
+    <div class="modal-backdrop" data-close-modal="modal-science"></div>
+    <div class="modal-card modal-lg">
+      <div class="modal-head">
+        <div>
+          <h2 id="msci-title">Vì sao học kiểu này?</h2>
+          <p class="muted">6 nguyên lý khoa học học tập đứng sau RMAL Cú Đà Lạt</p>
+        </div>
+        <button class="icon-close-btn" data-close-modal="modal-science" aria-label="Đóng">✕</button>
+      </div>
+      <div id="msci-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- ============ MODAL: LƯU / NHẬP JSON ============ -->
+  <div id="modal-backup" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="mbak-title">
+    <div class="modal-backdrop" data-close-modal="modal-backup"></div>
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <h2 id="mbak-title">Sao lưu &amp; Khôi phục tiến độ</h2>
+          <p class="muted">Dữ liệu lưu cục bộ trên máy của chị, chạy hoàn toàn offline</p>
+        </div>
+        <button class="icon-close-btn" data-close-modal="modal-backup" aria-label="Đóng">✕</button>
+      </div>
+      <div class="modal-body">
+        <div id="backup-v2-summary"></div>
+        <div class="backup-actions">
+          <button id="btn-export-json" class="btn btn-teal full-w">⬇ Xuất file tiến độ (.json)</button>
+          <label class="btn btn-outline full-w file-btn">
+            ⬆ Nhập file tiến độ (.json)
+            <input type="file" id="input-import-json" accept="application/json,.json" hidden />
+          </label>
+        </div>
+        <div id="backup-status" class="muted" style="margin-top: 12px;"></div>
+        <hr class="divider" />
+        <p class="muted small-text">Nếu muốn bắt đầu lại từ đầu (nhớ xuất JSON dự phòng trước):</p>
+        <button id="btn-reset-all" class="btn btn-ghost-danger btn-sm">Xoá toàn bộ tiến độ trên máy này</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ MODAL: MÀN HÌNH CHỮ TO (W-L-S TRONG LỚP) ============ -->
+  <div id="modal-bigtext" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="mbig-title">
+    <div class="modal-backdrop" data-close-modal="modal-bigtext"></div>
+    <div class="modal-card modal-fullscreen">
+      <div class="modal-head">
+        <h2 id="mbig-title">Chế độ nhìn trong lớp (chữ to)</h2>
+        <button class="icon-close-btn" data-close-modal="modal-bigtext" aria-label="Đóng">✕</button>
+      </div>
+      <div id="mbig-body" class="bigtext-body"></div>
+      <div class="bigtext-footer">
+        <button id="btn-bigtext-speak" class="btn btn-teal">🔊 Nghe lại mẫu</button>
+        <button id="btn-bigtext-copy" class="btn btn-coral">📋 Copy lời</button>
+        <button class="btn btn-outline" data-close-modal="modal-bigtext">Đóng</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <button id="fab-notebook" class="fab-notebook" aria-label="Mở sổ ghi">📓</button>
+  <div id="notebook-drawer" class="notebook-drawer hidden" role="dialog" aria-label="Sổ ghi chép">
+    <div id="nb-backdrop" class="nb-backdrop"></div>
+    <aside class="nb-panel">
+      <div class="nb-head"><h2>📓 Sổ ghi chép</h2><button id="nb-close" class="icon-close-btn" aria-label="Đóng">✕</button></div>
+      <div class="nb-tools">
+        <select id="nb-class-select" class="select-input">
+          <option value="all">Tất cả</option><option value="0">Chung / Proposal</option>
+          <option value="1">Class 1</option><option value="2">Class 2</option><option value="3">Class 3</option><option value="4">Class 4</option><option value="5">Class 5</option>
+          <option value="6">Class 6</option><option value="7">Class 7</option><option value="8">Class 8</option><option value="9">Class 9</option><option value="10">Class 10</option><option value="11">Class 11</option><option value="12">Class 12</option><option value="13">Class 13</option><option value="14">Class 14</option><option value="15">Class 15</option>
+        </select>
+        <input id="nb-search-input" class="text-input" placeholder="Tìm trong sổ..." />
+        <button id="nb-btn-add-row" class="btn btn-coral btn-sm">+ Dòng mới</button>
+        <button id="nb-btn-timestamp" class="btn btn-outline btn-sm">? giờ:phút</button>
+        <button id="nb-btn-export-txt" class="btn btn-outline btn-sm">Xuất .txt</button>
+        <button id="nb-btn-print" class="btn btn-outline btn-sm">In</button>
+        <button id="nb-btn-ask-claude" class="btn btn-outline btn-sm">Hỏi Claude</button>
+      </div>
+      <div id="nb-rows-container"></div>
+    </aside>
+  </div>
+  <div id="print-notebook-area"></div>
+  <div id="selection-popover" class="selection-popover hidden">
+    <span id="sel-preview-text"></span>
+    <button id="sel-act-note" class="btn btn-teal btn-sm">Ghi sổ</button>
+    <button id="sel-act-card" class="btn btn-coral btn-sm">Tạo thẻ</button>
+    <button id="sel-act-question" class="btn btn-gold btn-sm">Hỏi lại tôi</button>
+    <button id="sel-act-speak" class="btn btn-outline btn-sm">🔊</button>
+    <button id="sel-act-close" class="btn btn-ghost btn-sm">✕</button>
+  </div>
+  <div id="confetti-layer" class="confetti-layer" aria-hidden="true"></div>
+  <div id="modal-create-card" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-backdrop" data-close-modal="modal-create-card"></div>
+    <div class="modal-card modal-lg">
+      <div class="modal-head"><h2 id="mcc-title">Tạo thẻ</h2><button class="icon-close-btn" data-close-modal="modal-create-card" aria-label="Đóng">✕</button></div>
+      <div id="mcc-body" class="modal-body"></div>
+    </div>
+  </div>
+  <div id="modal-ask-claude" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-backdrop" data-close-modal="modal-ask-claude"></div>
+    <div class="modal-card modal-lg">
+      <div class="modal-head"><h2>Hỏi thêm Claude</h2><button class="icon-close-btn" data-close-modal="modal-ask-claude" aria-label="Đóng">✕</button></div>
+      <div id="mac-body" class="modal-body"></div>
+    </div>
+  </div>
+  <div id="modal-mobile-more" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-backdrop" data-close-modal="modal-mobile-more"></div>
+    <div class="modal-card modal-lg">
+      <div class="modal-head"><h2>Mọi phòng</h2><button class="icon-close-btn" data-close-modal="modal-mobile-more" aria-label="Đóng">✕</button></div>
+      <div id="mmm-body" class="modal-body"></div>
+    </div>
+  </div>
+  <script src="data.js"></script>
+  <script src="data-lessons-1.js"></script>
+  <script src="data-lessons-2.js"></script>
+  <script src="data-seminar.js"></script>
+  <script src="audio-map.js"></script>
+  <script src="app.js"></script>
+  <script src="app-v2-core.js"></script>
+  <script src="app-v2-screens.js"></script>
+  <script src="video.js"></script>
+  <script src="vi-map.js"></script>
+  <script src="ipa-map.js"></script>
+  <script src="dich.js"></script>
+  <script src="classroom-v3.js"></script>
+</body>
+</html>
