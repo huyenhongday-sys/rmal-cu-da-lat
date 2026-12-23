@@ -325,7 +325,26 @@ window.LESSON_EN = Object.assign(window.LESSON_EN || {}, {
       "Contingency planning explains in advance how midterm exam weeks or public holidays will be logged in the teaching log and made up."
     ],
     grade6En: "My 19-week timeline (February 15 to June 25, 2027) maps out two weeks for permissions and piloting with about 10 students, one week for pre-testing, ten weeks for the 30-lesson routine, one week for post-testing, two weeks for double scoring ICC, and three weeks for JASP analysis, writing, and teaching the routine to the comparison class, with a self-funded budget of 685,000 VND.",
-    extra: []
+    extra: [
+      {
+        en: "When teaching the Management Plan (covered in Class 8 Slides 12–15 right after Ethnography), Dr. Minh reassured students that it is the easiest part of the proposal and only needs to answer four questions: (1) What steps are there? (2) When does each begin and end? (3) What concrete deliverable comes out of each step? (4) What resources or budget are needed?",
+        vi: "Khi giảng phần Kế hoạch Quản lý (nằm ở Slide 12–15 buổi Class 8 ngay sau bài Dân tộc học), thầy Minh trấn an học viên đây là phần dễ nhất của đề cương và chỉ cần trả lời đủ 4 câu hỏi: (1) Có mấy bước, là những bước nào? (2) Ngày bắt đầu và kết thúc từng bước? (3) Sản phẩm đầu ra cụ thể (deliverable) của mỗi bước là gì? (4) Cần nguồn lực/kinh phí gì?",
+        exEn: "In my proposal, every stage names a concrete deliverable—such as 10 piloted items in Weeks 1–2, 90 Form A recordings in Week 3, and 180 double-rated scores in Weeks 15–16.",
+        exVi: "Trong đề cương của tôi, mỗi chặng đều gắn với một sản phẩm đầu ra cụ thể—như bộ đề đã pilot ở Tuần 1–2, 90 file ghi âm Form A ở Tuần 3, và 180 bài chấm đôi ở Tuần 15–16."
+      },
+      {
+        en: "Dr. Minh showed the exact three-part format expected for implementation planning (Slides 13–14): one short overview paragraph in the main text, supported by a 5-column Work Breakdown Table (Task | Deliverable | Budget | Start Time | End Time) and a visual Gantt Chart—while reminding everyone that designing a solid Method matters far more than overcomplicating the management plan.",
+        vi: "Thầy Minh chiếu đúng mẫu trình bày 3 phần cho kế hoạch triển khai (Slide 13–14): 1 đoạn văn tóm tắt ngắn trong bài chính, đi kèm Bảng phân rã công việc 5 cột (Công việc | Sản phẩm đầu ra | Kinh phí | Bắt đầu | Kết thúc) và Biểu đồ Gantt trực quan—đồng thời dặn thiết kế phần Method vững chắc quan trọng hơn nhiều so với việc làm phức tạp hóa kế hoạch quản lý.",
+        exEn: "Keeping a concise summary paragraph in my 8-page main proposal and placing the detailed 5-column table and Gantt chart in the Appendices satisfies both Slide 13–14 and the 8-page limit.",
+        exVi: "Giữ một đoạn tóm tắt gọn trong 8 trang chính của đề cương và đưa bảng 5 cột chi tiết cùng biểu đồ Gantt ra Phụ lục giúp đáp ứng trọn vẹn cả mẫu Slide 13–14 lẫn giới hạn 8 trang."
+      },
+      {
+        en: "At the end of Class 7 (Slide 12), Dr. Minh also gave a 9-question Design and Method reflection checklist ending with two practical feasibility prompts: 'What problems or challenges do you anticipate with your design choice, and how will you overcome them?'",
+        vi: "Cuối buổi Class 7 (Slide 12), thầy Minh cũng đưa bảng tự rà soát Design & Method gồm 9 câu hỏi, kết lại bằng 2 câu thực tế về quản trị rủi ro: 'Bạn dự lường những trục trặc hay thách thức nào với thiết kế đã chọn, và sẽ khắc phục chúng ra sao?'",
+        exEn: "Anticipating April public holidays (April 16 and April 30, 2027) and student absences in advance lets me build make-up sessions and a teaching log straight into my 19-week plan.",
+        exVi: "Dự lường trước các ngày nghỉ lễ tháng 4/2027 và việc học sinh vắng mặt giúp tôi cài sẵn lịch dạy bù và nhật ký giảng dạy ngay trong kế hoạch 19 tuần."
+      }
+    ]
   },
 
   "c8-m1": {
@@ -507,7 +526,26 @@ window.LESSON_EN = Object.assign(window.LESSON_EN || {}, {
       "Applying this to our proposals and the December 27 defense means replacing overconfident phrases like 'will definitely prove' with hedged phrasing such as 'is expected to support' or 'within this specific context.'"
     ],
     grade6En: "In the Expected Results section of my proposal, instead of writing 'Grade 6 students will master complete sentences,' I use natural B2 hedging: 'The experimental class is expected to show greater improvement in complete-sentence answers after controlling for pre-test scores, although grammatical accuracy may develop more slowly.'",
-    extra: []
+    extra: [
+      {
+        en: "At the end of Class 8 (transcript Part 4), Dr. Minh connected Group D's hedging article—Nguyen (2018)—directly with Group I's earlier Appraisal article—Nguyen (2026)—noting that the class now had two concrete Vietnamese model studies analyzing academic stance and cautious claims in English writing.",
+        vi: "Ở cuối buổi Class 8 (ghi âm Phần 4), thầy Minh nối trực tiếp bài báo về rào đón (hedging) của Nhóm D—Nguyen (2018)—với bài báo về Appraisal trước đó của Nhóm I—Nguyen (2026)—nhấn mạnh cả lớp đã có hai nghiên cứu mẫu tại Việt Nam phân tích cách thể hiện lập trường và sự thận trọng trong viết học thuật.",
+        exEn: "Both articles remind me to calibrate my academic claims carefully so my proposal never overstates what a 10-week intact-class study can show.",
+        exVi: "Cả hai bài báo đều nhắc tôi điều chỉnh mức độ khẳng định thật cẩn trọng để đề cương không bao giờ nói quá những gì một nghiên cứu 10 tuần trên lớp nguyên vẹn có thể chỉ ra."
+      },
+      {
+        en: "In the second half of Class 8 (Slides 16–17), Dr. Minh demonstrated how to build an Annotated Bibliography (20–24 items per group, 7–8 per member, ~100–300 words each) using a 4-column Analysis Table ('What is it about? What is its value? What does it contribute to our problem? Where can readers find it?'), warning students never to copy-paste the abstract.",
+        vi: "Ở nửa sau Class 8 (Slide 16–17), thầy hướng dẫn cách làm Annotated Bibliography (20–24 nguồn/nhóm, 7–8 nguồn/người, ~100–300 từ/mục) qua Bảng phân tích 4 cột ('Bài viết về gì? Giá trị ra sao? Đóng góp gì cho vấn đề của nhóm? Tìm đọc ở đâu?'), và dặn tuyệt đối không copy-paste nguyên abstract của tác giả.",
+        exEn: "Dr. Minh also noted five ways to organize bibliography entries—alphabetical, thematic, chronological, by author, or by source type—and suggested Zotero for clean APA 7 citations.",
+        exVi: "Thầy cũng nêu 5 cách sắp xếp danh mục chú giải—theo bảng chữ cái, theo chủ đề, theo thời gian, theo tác giả hoặc theo loại nguồn—và gợi ý dùng Zotero để xuất chuẩn APA 7."
+      },
+      {
+        en: "Advising a classmate in Class 8 who wanted to add corpus articles without doing corpus research, Dr. Minh clarified the true job of a proposal's Literature Review: show how previous studies solved the problem quantitatively or qualitatively, what we can learn from their methods, and what unanswered questions remain for our own study.",
+        vi: "Tư vấn trực tiếp trên lớp Class 8 cho một học viên định nhét thêm bài corpus dù không làm corpus, thầy Minh chốt lại nhiệm vụ thật sự của phần Literature Review trong đề cương: chỉ ra các nghiên cứu trước đã giải quyết vấn đề bằng định lượng hay định tính ra sao, học được gì từ phương pháp của họ, và còn câu hỏi nào bỏ ngỏ cho đề tài của mình.",
+        exEn: "Following that advice, my Literature Review critiques how prior speaking studies measured general fluency or lacked control groups, leading directly to my 0–3 AS-unit rubric and two-class design.",
+        exVi: "Làm đúng lời khuyên đó, tổng quan tài liệu của tôi phân tích cách các bài trước đo độ trôi chảy chung hoặc thiếu nhóm đối chứng, từ đó dẫn thẳng tới thang 0–3 neo AS-unit và thiết kế hai lớp."
+      }
+    ]
   },
 
   "c9-m1": {

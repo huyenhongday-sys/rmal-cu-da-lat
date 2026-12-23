@@ -898,7 +898,7 @@ const DATA = {
       title: "Proposal Presentations (3) — Pinky",
       titleVi: "Thuyết trình Đề cương — Buổi 3 (Sáng CN 27/12 • Lượt thứ 4: chị Hồng!)",
       depth: "deep",
-      readings: "Guide for Classes 11–15 (12/12): 14 slide (15 phút) + Live Q&A 10–15 phút; Rubric 2 (20%) • Thứ tự Class 13: (1) Nghiêm Thị Minh Thư, (2) Trần Gia Huy, (3) Nguyễn Thị Thu Phương, (4) Bùi Nguyễn Thảo Hồng, (5) Võ Duy Tuấn, (6) Võ Ngọc Bích Huyền, (7) Nguyễn Dương Cát Uyên",
+      readings: "Guide for Classes 11–15 (12/12): 14 slide (15 phút) + Live Q&A 10–15 phút (tổng 25–30 phút); Rubric 2 (20%) • Buổi sáng CN 27/12 có 7 người trình bày liên tục không nghỉ giải lao — Bùi Nguyễn Thảo Hồng trình bày lượt thứ 4/7",
       bigQuestion: "Sáng CN 27/12 (lượt thứ 4): trình bày mạch lạc 14 slide (15 phút) đề tài khung câu lớp 6 và trả lời Live Q&A (10–15 phút) bình tĩnh, trung thực.",
       keyPoints: [
         "Cấu trúc 14 slide (15 phút) của chị Hồng: Context & Problem (2–3', Slide 1–3) → Theoretical Framework & Gap (3', Slide 4–5: Purba & Zaki 2021; Scaffolding 1976, Output Hypothesis 1985, Skill Acquisition 2007) → RQ & Methodological Design (5–6', Slide 6–10: Quasi-experiment 6/1 & 6/2, ~90 HS, Global Success 6).",

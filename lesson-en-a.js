@@ -137,7 +137,32 @@ window.LESSON_EN = Object.assign(window.LESSON_EN || {}, {
       "Methodology is the logical rationale explaining why those design and method choices fit the research paradigm and question."
     ],
     grade6En: "Because my research question asks about the effect of a 10-week routine on complete-sentence speaking scores, a quantitative quasi-experimental design is the best fit, rather than choosing quantitative methods for prestige.",
-    extra: []
+    extra: [
+      {
+        en: "Dr. Minh summed up research with a simple formula—Question plus System plus Evidence—stating clearly: 'If you collect and analyze data, it is research; if you don't collect data, it is something else.'",
+        vi: "Thầy Minh gói gọn bản chất nghiên cứu bằng công thức Câu hỏi + Hệ thống + Bằng chứng, khẳng định rõ: 'Nếu có thu thập và phân tích dữ liệu thì mới là nghiên cứu; không thu dữ liệu thì là thứ khác.'",
+        exEn: "Thinking of three friends who eat spicy food and have good English pronunciation is just coincidence, whereas surveying 300 learners systematically is research.",
+        exVi: "Nghĩ đến 3 người bạn ăn cay mà phát âm tiếng Anh hay chỉ là sự trùng hợp ngẫu nhiên, còn khảo sát có hệ thống 300 người học mới là nghiên cứu."
+      },
+      {
+        en: "Throughout Class 2, Dr. Minh used his 'spicy food and English pronunciation' thread to distinguish correlational studies (measuring spice habits and pronunciation without intervening) from experiments (assigning one group chili daily and another none).",
+        vi: "Xuyên suốt Class 2, thầy Minh dùng ví dụ vui 'ăn cay và phát âm tiếng Anh' để tách bạch nghiên cứu tương quan (chỉ đo mức ăn cay và điểm phát âm, không can thiệp) với thực nghiệm (cho một nhóm ăn ớt mỗi ngày và nhóm kia không ăn).",
+        exEn: "In my Grade 6 project, I actively introduce a 10-minute sentence-frame intervention in one class rather than merely observing existing habits.",
+        exVi: "Trong đề tài lớp 6, tôi chủ động đưa can thiệp khung câu 10 phút vào một lớp chứ không chỉ quan sát thói quen sẵn có."
+      },
+      {
+        en: "Dr. Minh presented five non-mutually-exclusive dimensions of research (Slides 7–8): primary vs. secondary, basic vs. applied, cross-sectional vs. longitudinal, quantitative vs. qualitative, and single vs. mixed methods, stressing that course proposals must be primary research.",
+        vi: "Thầy Minh giảng 5 chiều phân loại nghiên cứu không loại trừ nhau (Slide 7–8): sơ cấp/thứ cấp, cơ bản/ứng dụng, cắt ngang/theo thời gian, định lượng/định tính, đơn lẻ/hỗn hợp, và nhấn mạnh đề cương môn này bắt buộc là nghiên cứu sơ cấp (primary research).",
+        exEn: "My Grade 6 proposal is primary, applied, quantitative research collecting data at two time points (pre-test and post-test) across 10 weeks.",
+        exVi: "Đề cương lớp 6 của tôi là nghiên cứu sơ cấp, ứng dụng, định lượng, thu dữ liệu ở hai thời điểm tiền kiểm và hậu kiểm qua 10 tuần."
+      },
+      {
+        en: "Showing Farsani and Jamali's (2024) bibliometric keyword network map on Slide 5, Dr. Minh highlighted major applied linguistics clusters (SLA, EFL, corrective feedback, motivation, assessment) and reminded students never to make claims beyond their evidence boundaries (Slide 6).",
+        vi: "Chiếu bản đồ mạng từ khóa của Farsani & Jamali (2024) ở Slide 5, thầy chỉ các cụm chủ đề lớn trong Ngôn ngữ học Ứng dụng và dặn học viên tuyệt đối không kết luận vượt quá ranh giới bằng chứng dữ liệu có được (Slide 6).",
+        exEn: "Because my evidence comes from two intact Grade 6 classes in one school, I keep my claims within similar public lower-secondary classrooms.",
+        exVi: "Vì bằng chứng của tôi chỉ đến từ hai lớp 6 nguyên vẹn ở một trường, tôi giữ kết luận trong phạm vi các lớp THCS công lập tương đồng."
+      }
+    ]
   },
 
   "c2-m2": {
@@ -149,7 +174,26 @@ window.LESSON_EN = Object.assign(window.LESSON_EN || {}, {
       "Pragmatism avoids committing to one side and prioritizes whatever works best to answer practical problems, serving as the common foundation for mixed methods."
     ],
     grade6En: "If asked at the defense why my study is postpositivist rather than positivist, I can explain that Grade 6 speaking performance is shaped by nerves, health, and rater judgment, so measurement is imperfect and requires controls like parallel forms, two raters, and ICC.",
-    extra: []
+    extra: [
+      {
+        en: "To help students remember 'paradigm,' Dr. Minh used the memory cue 'para = overarching umbrella,' admitted philosophy was intense when he first studied it, and noted on Slide 18 that proposals are graded on 'paradigm fit.'",
+        vi: "Để học viên dễ nhớ từ 'paradigm', thầy Minh gợi mẹo 'para = chiếc ô bao trùm phía trên', chia sẻ phần triết lý này từng rất nhức đầu hồi thầy mới học, và chỉ rõ trên Slide 18 rằng đề cương được chấm tiêu chí 'paradigm fit' (khớp hệ hình).",
+        exEn: "Stating postpositivism explicitly in my Design and Method section shows clear alignment between my worldview and my quasi-experimental ANCOVA plan.",
+        exVi: "Nêu rõ hệ hình hậu thực chứng trong mục Design & Method cho thấy sự khớp nối chặt giữa thế giới quan và kế hoạch bán thực nghiệm chạy ANCOVA."
+      },
+      {
+        en: "On Slides 9–12, Dr. Minh contrasted Realism in Positivism with Critical Realism in Postpositivism—where reality can only be approximated and objectivity is a regulative ideal—alongside Relativism in Constructivism (e.g., studying ethnic minority learners' challenges) and Pragmatism.",
+        vi: "Trên Slide 9–12, thầy đối chiếu Thực tại luận của Thực chứng với Thực tại phê phán của Hậu thực chứng—nơi thực tại chỉ có thể tiệm cận gần đúng và tính khách quan là lý tưởng định hướng—cùng Tương đối luận của Kiến tạo (như ví dụ tìm hiểu khó khăn của HS dân tộc thiểu số) và Thực dụng.",
+        exEn: "Under critical realism, my 0–3 speaking score approximates Grade 6 sentence ability rather than capturing it with zero measurement error.",
+        exVi: "Theo thực tại phê phán, điểm nói 0–3 tiệm cận gần đúng năng lực nói trọn câu của học sinh lớp 6 chứ không đo tuyệt đối không sai số."
+      },
+      {
+        en: "Using Saunders, Lewis, and Thornhill's (2019) six-layer Research Onion on Slide 13, Dr. Minh illustrated three reasoning paths: deduction ('all humans are mortal'), induction ('grass, lotus, and rose leaves are green'), and abduction ('waking up to a wet yard and inferring rain, then testing it with data').",
+        vi: "Dùng mô hình Củ hành nghiên cứu 6 lớp của Saunders, Lewis & Thornhill (2019) trên Slide 13, thầy minh họa 3 lối lập luận bằng ví dụ đời thường: suy diễn ('mọi người đều phải chết'), quy nạp ('lá cỏ, lá sen, lá hồng đều xanh'), và suy luận giả định tốt nhất abduction ('ngủ dậy thấy sân ướt đoán trời mưa rồi kiểm tra lại bằng dữ liệu').",
+        exEn: "My Grade 6 proposal follows deductive reasoning from scaffolding and output theories down to testable pre-test and post-test speaking scores.",
+        exVi: "Đề cương lớp 6 của tôi đi theo lối suy diễn từ lý thuyết giàn giáo và đầu ra xuống điểm kiểm tra nói tiền kiểm – hậu kiểm."
+      }
+    ]
   },
 
   "c2-m3": {
@@ -160,7 +204,26 @@ window.LESSON_EN = Object.assign(window.LESSON_EN || {}, {
       "The research purpose states what the present study will do to address that gap, typically framed as 'This study investigates the effect of...'"
     ],
     grade6En: "My Introduction follows a clear flow: full-sentence speaking matters for classroom communication (territory), Grade 6 students often give one-word answers (problem), Purba and Zaki (2021) lacked a comparison group and tested Grade 7 (prior work and gap), so my study tests a 10-minute routine over 10 weeks with two Grade 6 classes (purpose).",
-    extra: []
+    extra: [
+      {
+        en: "Dr. Minh warned that a previous cohort mistakenly submitted a completed research report instead of a research proposal, emphasizing on Slides 15–16 that a proposal is written before data collection in future tense and uniquely includes Expected Results and a Management Plan.",
+        vi: "Thầy Minh cảnh báo từng có khóa nộp nhầm báo cáo nghiên cứu (report) thay vì đề cương (proposal), nhấn mạnh trên Slide 15–16 rằng proposal viết trước khi thu dữ liệu ở thì tương lai và có thêm 2 phần riêng là Kết quả dự kiến (Expected Results) và Kế hoạch quản lý (Management Plan).",
+        exEn: "In my proposal and presentation, I write 'data will be collected in 2027' and present hedged expected outcomes plus a 19-week budget and timeline.",
+        exVi: "Trong đề cương và bài thuyết trình, tôi dùng thì tương lai 'dữ liệu sẽ thu năm 2027' kèm kết quả dự kiến thận trọng và lịch trình – kinh phí 19 tuần."
+      },
+      {
+        en: "Explaining why proposals exist, Dr. Minh noted that graduate students must persuade a thesis committee while professional researchers must persuade funders because research is expensive, adding: 'In this course I am not asking you to conduct the study—just present a rigorous proposal.'",
+        vi: "Giải thích vì sao cần viết đề cương, thầy nói học viên phải thuyết phục hội đồng luận văn còn nhà nghiên cứu phải xin tài trợ vì nghiên cứu tốn kém, và dặn rõ: 'Trong môn này thầy không bắt các bạn làm nghiên cứu thật mà cần ý tưởng trình bày thành một đề cương chặt chẽ.'",
+        exEn: "Knowing we design rather than execute the full 19-week intervention during Fall 2026 lets me focus on making my methodology watertight.",
+        exVi: "Biết môn học yêu cầu thiết kế đề cương chặt chẽ chứ chưa chạy thực địa 19 tuần ngay trong học kỳ giúp tôi tập trung trau chuốt phương pháp."
+      },
+      {
+        en: "On Slides 20–21, Dr. Minh assigned groups to compare a report with a proposal across function, structure, and style/diction, and analyze three sample abstracts using six questions that distinguish 'what findings showed' (description) from 'what results indicated' (interpretation).",
+        vi: "Trên Slide 20–21, thầy giao bài nhóm so sánh 1 report với 1 proposal về mục đích, cấu trúc và văn phong/từ vựng (style & diction), đồng thời phân tích 3 abstract qua 6 câu hỏi—tách rõ 'findings showed' (mô tả kết quả) với 'results indicated' (diễn giải ý nghĩa).",
+        exEn: "In my abstract, 'higher post-test scores' describes potential findings, whereas 'supporting syntactic processing in large classes' explains what those results would indicate.",
+        exVi: "Trong abstract của tôi, 'điểm hậu kiểm cao hơn' là mô tả kết quả, còn 'hỗ trợ xử lý cú pháp trong lớp đông' là diễn giải ý nghĩa."
+      }
+    ]
   },
 
   "c2-m4": {
@@ -171,7 +234,26 @@ window.LESSON_EN = Object.assign(window.LESSON_EN || {}, {
       "The null hypothesis (H0) states that there is no difference between groups, serving as the statistical baseline that tests seek to reject."
     ],
     grade6En: "My single quantitative RQ meets all five criteria: 'What is the effect of a 10-minute sentence-frame speaking routine, used at the start of every English lesson for 10 weeks, on Grade 6 students' ability to answer questions in complete sentences?'",
-    extra: []
+    extra: [
+      {
+        en: "On Slide 22, Dr. Minh listed five criteria for effective research questions—clear and specific, focused and narrow, relevant and concise, precise and complex, and arguable and testable—advising students to cut hesitant words like 'maybe' or 'possibly' from RQs.",
+        vi: "Trên Slide 22, thầy Minh nêu 5 tiêu chí của câu hỏi nghiên cứu tốt—rõ và cụ thể, tập trung và hẹp, liên quan và ngắn gọn, chính xác và đủ độ sâu, có thể tranh luận và kiểm chứng được—đồng thời dặn bỏ các từ rụt rè như 'maybe' hay 'possibly' khỏi RQ.",
+        exEn: "Instead of asking 'Could frames maybe help Grade 6 speaking?', my RQ states the exact 10-minute routine, 10-week duration, and complete-sentence outcome.",
+        exVi: "Thay vì hỏi 'Liệu khung câu có lẽ giúp ích cho việc nói lớp 6 không?', RQ của tôi nêu rõ quy trình 10 phút, 10 tuần và đầu ra câu hoàn chỉnh."
+      },
+      {
+        en: "On Slides 23–24, Dr. Minh warned against four bad RQ types: overly broad policy questions, 'How to...' questions (noting many Vietnamese papers read like teaching guides rather than empirical research), value judgments ('Is lecturing good?', 'best program'), and unarguable facts ('Who wrote The Story of Kieu?' or a simple yes/no DLU decade check).",
+        vi: "Trên Slide 23–24, thầy cảnh báo 4 kiểu RQ cần tránh: câu quá rộng, câu 'How to...' (thầy nhận xét nhiều bài ở VN viết giống tài liệu hướng dẫn dạy học hơn là nghiên cứu), câu hỏi phán xét tốt/xấu ('Is lecturing good?', 'chương trình tốt nhất'), và câu sự thật hiển nhiên ('Ai viết Truyện Kiều?' hay câu chỉ tra bảng điểm 10 năm ĐH Đà Lạt là biết).",
+        exEn: "Rather than writing a guide on 'How to use sentence frames in Grade 6,' I test 'What is the effect of a 10-minute sentence-frame speaking routine...?'",
+        exVi: "Thay vì viết cẩm nang 'Cách dùng khung câu ở lớp 6', tôi kiểm định thực nghiệm 'Tác động của quy trình nói khung câu 10 phút là gì?'"
+      },
+      {
+        en: "Comparing 'Does playing video games positively affect reading skills?' with 'In what ways does playing video games benefit reading skills?' (Slide 24), Dr. Minh explained that both are valid RQs belonging to two different paradigms—positivist quantitative testing versus constructivist qualitative exploration—and had groups practice the 8-step Topic Selection Worksheet funnel.",
+        vi: "So sánh hai câu hỏi về trò chơi điện tử và kỹ năng đọc (Slide 24), thầy giải thích cả hai đều làm được nhưng thuộc hai hệ hình khác nhau—kiểm định định lượng và khám phá định tính—rồi cho các nhóm thực hành phiếu phễu 8 bước thu hẹp đề tài (Topic Selection Worksheet).",
+        exEn: "Using the 8-step funnel, I narrowed ELT -> teaching speaking -> sentence frames -> public secondary school -> Grade 6 -> complete-sentence answers -> my focused RQ.",
+        exVi: "Áp dụng phễu 8 bước, tôi thu hẹp từ ELT -> dạy nói -> khung câu -> trường THCS công lập -> Lớp 6 -> trả lời trọn câu -> RQ trọng tâm."
+      }
+    ]
   },
 
   "c3-m1": {
@@ -182,7 +264,26 @@ window.LESSON_EN = Object.assign(window.LESSON_EN || {}, {
       "Both have trade-offs: quantitative studies capture broad patterns and test intervention effects but can miss underlying reasons, whereas qualitative studies uncover lived experiences in depth but cannot generalize statistically to whole populations."
     ],
     grade6En: "Measuring whether a 10-week routine raises complete-sentence scores more than regular instruction calls for a quantitative design, whereas exploring how Grade 6 students feel when called on to speak in English would call for a qualitative study.",
-    extra: []
+    extra: [
+      {
+        en: "In Class 2 and Class 3 (Slides 2–10), Dr. Minh placed the Research Question at the inner core of concentric circles surrounded by Methodology and Paradigm, warning that 'quantitative = numbers, qualitative = words' is overly simplistic: quantitative tests relationships among isolated variables in standardized settings, while qualitative interprets holistic meaning in natural settings where the researcher is the instrument.",
+        vi: "Ở Class 2 và Class 3 (Slide 2–10), thầy đặt Câu hỏi nghiên cứu ở tâm vòng tròn đồng tâm bao quanh bởi Phương pháp luận và Hệ hình, đồng thời lưu ý nói 'định lượng = số, định tính = chữ' là quá đơn giản: định lượng kiểm định quan hệ giữa các biến trong điều kiện chuẩn hóa, còn định tính giải mã ý nghĩa toàn diện trong bối cảnh tự nhiên nơi chính nhà nghiên cứu là công cụ đo.",
+        exEn: "My study isolates the 10-minute routine and standardizes a 10-item oral test to test a variable relationship, fitting Class 3's five-step quantitative architecture.",
+        exVi: "Nghiên cứu của tôi tách biến quy trình 10 phút và chuẩn hóa bài thi nói 10 câu để kiểm định quan hệ giữa các biến, khớp với kiến trúc 5 bước định lượng ở Class 3."
+      },
+      {
+        en: "On Class 3 Slide 6, Dr. Minh grouped quantitative methods into three main families: Experimental Design (true vs. quasi-experiments manipulating conditions), Survey Design (descriptive vs. correlational without manipulating settings), and Language Testing and Assessment (validating tests using Item Response Theory and Generalizability Theory).",
+        vi: "Trên Slide 6 Class 3, thầy chia phương pháp định lượng thành 3 nhánh chính: Thiết kế Thực nghiệm (thực nghiệm thật và bán thực nghiệm có tác động điều kiện), Thiết kế Khảo sát (mô tả và tương quan, không can thiệp bối cảnh), và Kiểm tra Đánh giá Ngôn ngữ (thẩm định đề thi bằng IRT và Lý thuyết khái quát hóa).",
+        exEn: "Within those three quantitative families, my Grade 6 project sits in Experimental Design (quasi-experiment) while borrowing rubric-validation care from Language Assessment.",
+        exVi: "Trong ba nhánh định lượng đó, đề tài lớp 6 của tôi thuộc nhánh Thực nghiệm (bán thực nghiệm) đồng thời vận dụng quy trình kiểm chứng thang chấm từ nhánh Kiểm tra Đánh giá."
+      },
+      {
+        en: "Dr. Minh also pointed out that readers can tell whether a study is cross-sectional or longitudinal simply by reading how data collection is described in the Method section, even when the abstract never uses those labels.",
+        vi: "Thầy Minh chỉ rõ người đọc có thể nhận ra ngay nghiên cứu thuộc kiểu cắt ngang hay theo thời gian chỉ bằng cách đọc mô tả quy trình thu dữ liệu ở phần Method, kể cả khi abstract không ghi nhãn.",
+        exEn: "Describing pre-test in Week 3 and post-test in Week 14 on the same 90 Grade 6 students makes my two-wave time frame unmistakable to reviewers.",
+        exVi: "Mô tả rõ tiền kiểm ở Tuần 3 và hậu kiểm ở Tuần 14 trên cùng 90 học sinh lớp 6 giúp người chấm thấy ngay cấu trúc thời gian hai đợt đo."
+      }
+    ]
   },
 
   "c3-m2": {
@@ -194,7 +295,20 @@ window.LESSON_EN = Object.assign(window.LESSON_EN || {}, {
       "The qualitative phase added real value by uncovering two new anxiety sources (text length and distraction), physical symptoms such as dizziness and trembling, and student use of degree modifiers ('a bit', 'very', 'extremely'), leading to a proposed semantic differential scale starting at 'not at all'."
     ],
     grade6En: "In my Grade 6 reading lessons, Dang (2026) reminds me to pre-teach difficult vocabulary, break long texts into smaller chunks, activate background knowledge with K-W-L charts, and use short timed quizzes so students get used to time pressure.",
-    extra: []
+    extra: [
+      {
+        en: "On Class 3 Slides 11–13, Dr. Minh introduced the Pragmatic Venn diagram intersecting Positivism and Constructivism, along with five mixing rationales (Complementarity, Initiation, Expansion, Development, Triangulation) and three typologies: Concurrent (QUAN + QUAL), Sequential Explanatory (QUAN -> qual), and Sequential Exploratory (QUAL -> quan).",
+        vi: "Trên Slide 11–13 Class 3, thầy giới thiệu sơ đồ giao thoa Thực dụng giữa Thực chứng và Kiến tạo, 5 lý do trộn phương pháp và 3 kiểu thiết kế: Song song (QUAN + QUAL), Tuần tự Giải thích (QUAN -> qual) và Tuần tự Khám phá (QUAL -> quan).",
+        exEn: "Group H's Class 3 article, Dang (2026), exemplifies Sequential Explanatory (QUAN -> qual) by surveying 715 students first and interviewing 11 students to explain the scores.",
+        exVi: "Bài thảo luận Class 3 của Nhóm H—Dang (2026)—minh họa chuẩn kiểu Tuần tự Giải thích (QUAN -> qual): khảo sát 715 sinh viên trước rồi phỏng vấn 11 em để giải thích số liệu."
+      },
+      {
+        en: "Discussing mixed-methods articles in the course reading list, Dr. Minh noted that combining quantitative trends with qualitative explanations is one of the most common designs in contemporary applied linguistics journals, provided both phases connect logically.",
+        vi: "Khi bàn về chuỗi bài đọc của môn, thầy nhận xét kết hợp xu hướng số liệu định lượng với giải thích định tính là một trong những thiết kế phổ biến nhất trên tạp chí Ngôn ngữ học Ứng dụng hiện nay, miễn là hai pha kết nối logic.",
+        exEn: "While my 8-page MA proposal stays focused on one quantitative quasi-experiment, I can recommend a sequential explanatory interview phase for future research.",
+        exVi: "Dù đề cương 8 trang hiện tại giữ gọn ở bán thực nghiệm định lượng, tôi có thể đề xuất pha phỏng vấn tuần tự giải thích ở mục Hướng nghiên cứu tiếp theo."
+      }
+    ]
   },
 
   "c3-m3": {
@@ -206,7 +320,20 @@ window.LESSON_EN = Object.assign(window.LESSON_EN || {}, {
       "Confirmability asks whether findings stem from the data rather than researcher bias, supported by reflexivity, peer debriefing, and verbatim participant quotes."
     ],
     grade6En: "If a colleague conducts a qualitative study on Grade 6 students' attitudes toward group work, I can ask a sharp methodological question: 'Did you use member-checking or keep an audit trail to strengthen credibility and dependability?'",
-    extra: []
+    extra: [
+      {
+        en: "On Class 3 Slides 7–9, Dr. Minh mapped Qualitative Architecture as a five-stage cycle—entering the natural setting without manipulation, uncontrolled open-ended elicitation, co-constructing meaning through trust, iterative theme coding, and holistic thick description—across Case Studies, Ethnography, Narrative Inquiry, and Grounded Theory.",
+        vi: "Trên Slide 7–9 Class 3, thầy phác họa Kiến trúc Định tính gồm 5 chặng—vào bối cảnh tự nhiên không thao túng, khơi gợi mở, đồng kiến tạo ý nghĩa dựa trên niềm tin, mã hóa chủ đề lặp vòng và mô tả dày toàn diện—qua Case Study, Dân tộc học, Tự sự và Lý thuyết nền.",
+        exEn: "Understanding how qualitative researchers actively manage subjectivity instead of eliminating it helps me contrast trustworthiness with quantitative reliability.",
+        exVi: "Hiểu cách nghiên cứu định tính chủ động quản lý tính chủ quan thay vì xóa bỏ nó giúp tôi đối chiếu rõ độ đáng tin (trustworthiness) với độ tin cậy định lượng."
+      },
+      {
+        en: "Connecting back to Class 2 Slide 19, Dr. Minh paired each quantitative standard with its qualitative counterpart—Validity with Trustworthiness, and Reliability with Dependability—reminding students to evaluate every study using the criteria that match its paradigm.",
+        vi: "Nối lại với Slide 19 của Class 2, thầy ghép song song từng chuẩn định lượng với chuẩn định tính tương ứng—Validity đi với Trustworthiness, Reliability đi với Dependability—nhắc học viên chấm từng bài theo đúng hệ chuẩn của hệ hình đó.",
+        exEn: "When critiquing qualitative papers in class seminars, I ask about member checking and thick description rather than demanding large random samples.",
+        exVi: "Khi phản biện bài báo định tính trên lớp, tôi hỏi về kiểm chứng với người tham gia và mô tả dày chứ không đòi cỡ mẫu ngẫu nhiên lớn."
+      }
+    ]
   },
 
   "c3-m4": {
@@ -217,7 +344,26 @@ window.LESSON_EN = Object.assign(window.LESSON_EN || {}, {
       "When writing an abstract for a proposal before data collection, use future tense and cautious wording ('will examine', 'is expected to', 'may contribute') rather than reporting results as already obtained."
     ],
     grade6En: "My finalized Grade 6 abstract is 225 words, staying well within the 250-word limit while covering all five Rubric 3 elements: the one-word answer problem, the Grade 6 intervention gap, the two-class quasi-experimental method with AS-unit scoring and ANCOVA, hedged expected gains, and classroom implications.",
-    extra: []
+    extra: [
+      {
+        en: "On Class 3 Slide 17, Dr. Minh taught a crucial keyword rule for database searches: strip out relationship words ('compare,' 'contrast,' 'correlation,' 'causation,' 'relationship') and judgment words ('best,' 'worst,' 'pros,' 'cons,' 'advantages'), and search instead with core concept nouns, synonyms, and terminology.",
+        vi: "Trên Slide 17 Class 3, thầy dạy quy tắc đặt từ khóa cực quan trọng khi tìm cơ sở dữ liệu: phải BỎ các từ chỉ quan hệ ('compare', 'correlation', 'relationship'...) và từ phán xét ('best', 'pros', 'cons', 'advantages'...), chỉ giữ danh từ khái niệm cốt lõi, từ đồng nghĩa và thuật ngữ chuyên ngành.",
+        exEn: "When searching ERIC and Google Scholar for my proposal, I use ('sentence frames' OR 'speaking frames') AND ('EFL' OR 'young learners') rather than typing 'best advantages of sentence frames'.",
+        exVi: "Khi tìm trên ERIC và Google Scholar cho đề cương, tôi gõ ('sentence frames' OR 'speaking frames') AND ('EFL' OR 'young learners') thay vì gõ 'ưu điểm tốt nhất của khung câu'."
+      },
+      {
+        en: "On Class 3 Slides 16 and 18, Dr. Minh listed six core search venues (Google Scholar, Web of Science, ProQuest, ERIC, DLU Library, and Applied Linguistics Journals) alongside 11 explicit selection criteria (date range, relevance, topic, setting, design/method, location, language, author, reported outcomes, publication type, and peer review), which Group I used to build its 11-criterion rubric for 22 sources.",
+        vi: "Trên Slide 16 và 18 Class 3, thầy liệt kê 6 nguồn tìm kiếm chuẩn (Google Scholar, WoS, ProQuest, ERIC, Thư viện ĐH Đà Lạt, các tạp chí chuyên ngành) cùng 11 tiêu chí chọn/loại tường minh—chính là bộ 11 tiêu chí Nhóm I dùng để lọc 22 nguồn Annotated Bibliography.",
+        exEn: "Applyingpeer-review, empirical-outcome, and EFL-relevance filters helped me spot that none of our 22 group sources tested complete-sentence routines in Grade 6.",
+        exVi: "Áp bộ lọc bình duyệt, có kết quả thực nghiệm và sát bối cảnh EFL giúp tôi phát hiện cả 22 nguồn của nhóm chưa có bài nào thử nghiệm quy trình nói trọn câu ở lớp 6."
+      },
+      {
+        en: "On Class 3 Slide 14, Dr. Minh walked through a concrete Vietnamese school funnel example—ELT -> teaching grammar -> modals and auxiliaries -> using comics -> elementary learners -> modals of deduction -> Nguyen Du Junior High School—to show how specific a proposal topic must become before drafting the abstract.",
+        vi: "Trên Slide 14 Class 3, thầy chiếu ví dụ phễu thu hẹp gắn sát trường THCS Việt Nam—từ ELT -> dạy ngữ pháp -> động từ khuyết thiếu -> dùng truyện tranh -> trình độ sơ cấp -> modals of deduction -> Trường THCS Nguyễn Du—để chỉ rõ mức độ cụ thể cần đạt trước khi viết abstract.",
+        exEn: "Just like that junior high school example, my abstract names Grade 6 public secondary classes using Global Success 6 rather than talking vaguely about 'Vietnamese learners'.",
+        exVi: "Giống đúng ví dụ trường THCS đó, abstract của tôi chỉ rõ học sinh lớp 6 trường công lập học sách Global Success 6 chứ không nói chung chung 'người học Việt Nam'."
+      }
+    ]
   },
 
   "c4-m1": {
@@ -230,7 +376,20 @@ window.LESSON_EN = Object.assign(window.LESSON_EN || {}, {
       "Operationalization translates abstract constructs like 'noticing', 'learning', or 'complete-sentence speaking' into concrete, observable procedures and scoring criteria."
     ],
     grade6En: "In my study, the IV is the 10-minute sentence-frame routine over 10 weeks (30 lessons); the DV is the 0-to-30 score anchored on the AS-unit (Foster et al., 2000); the main potential confounder is baseline speaking level (controlled via Form A pre-test and ANCOVA); and extraneous events like absences or school activities are recorded in a teaching log.",
-    extra: []
+    extra: [
+      {
+        en: "On Class 4 Slides 4–5, Dr. Minh classified variables both by research role—giving five crisp classroom examples: teaching method (IV), learning outcome (DV), performance level (control/moderating), room temperature (extraneous), and prior knowledge (confounding)—and by measurement type: quantitative (discrete, continuous, interval, ratio) versus categorical (nominal, ordinal, binary/dichotomous).",
+        vi: "Trên Slide 4–5 Class 4, thầy phân loại biến theo cả 2 trục: theo vai trò (với 5 ví dụ siêu gọn: phương pháp dạy = IV, kết quả học = DV, mức năng lực = biến kiểm soát/điều tiết, nhiệt độ phòng = biến ngoại lai, kiến thức nền = biến nhiễu) và theo thang đo: định lượng (rời rạc, liên tục, khoảng, tỷ lệ) đối chiếu với phân loại (định danh, thứ bậc, nhị phân).",
+        exEn: "On Class 4 Slide 9's model, my IV is dichotomous (with vs. without the 10-minute routine) and my DV is treated as a 0-to-30 numerical speaking test score.",
+        exVi: "Theo đúng sơ đồ Slide 9 Class 4, biến độc lập của tôi là biến nhị phân (có và không có routine 10 phút) còn biến phụ thuộc là điểm kiểm tra nói từ 0 đến 30."
+      },
+      {
+        en: "On Class 4 Slide 3, Dr. Minh contrasted a research problem statement ('There is a lack of evidence on whether task-based activities help elementary EFL university students improve speaking skills') directly against its paired research question ('How do structured task-based speaking activities affect oral fluency...?'), and on Slide 6 broke a hypothesis into Observation -> Proposed Explanation -> Testing.",
+        vi: "Trên Slide 3 Class 4, thầy đặt song song một câu Phát biểu vấn đề (dạng câu trần thuật nêu thiếu bằng chứng) với Câu hỏi nghiên cứu tương ứng (dạng câu hỏi cụ thể định hướng điều tra), và ở Slide 6 tách Giả thuyết thành 3 bước: Quan sát -> Giải thích đề xuất -> Kiểm định.",
+        exEn: "Observing Grade 6 one-word replies leads to my proposed scaffolding explanation, which I test empirically across 30 lessons.",
+        exVi: "Quan sát học sinh lớp 6 đáp cộc lốc 1 từ dẫn tới lời giải thích bằng khung giàn giáo, rồi được tôi đưa vào kiểm định thực nghiệm qua 30 tiết."
+      }
+    ]
   },
 
   "c4-m2": {
@@ -243,7 +402,20 @@ window.LESSON_EN = Object.assign(window.LESSON_EN || {}, {
       "Random assignment differs from random sampling: random assignment allocates existing participants into groups to protect internal validity, while random sampling selects participants from a population to protect external validity."
     ],
     grade6En: "If the committee asks why I did not randomly assign individual students, I can answer that separating Grade 6 students from their intact classes would disrupt the school timetable, whereas keeping two intact classes preserves ecological validity and using a business-as-usual comparison group keeps instruction fair.",
-    extra: []
+    extra: [
+      {
+        en: "On Class 4 Slide 8, Dr. Minh defined the core mission of experimental design in plain words: 'You want to know whether your teaching method helped students improve their learning, and not some other factors... to eliminate rival explanations' such as prior knowledge, motivation, linguistic background, instructional context, or aptitude.",
+        vi: "Trên Slide 8 Class 4, thầy định nghĩa sứ mệnh cốt lõi của thiết kế thực nghiệm cực kỳ dễ hiểu: 'Bạn muốn biết liệu chính phương pháp dạy của mình giúp học sinh tiến bộ chứ không phải yếu tố nào khác... nhằm loại bỏ các cách giải thích cạnh tranh' như kiến thức nền, động lực, nền tảng ngôn ngữ, bối cảnh dạy hay năng khiếu.",
+        exEn: "To rule out rival explanations between Classes 6/1 and 6/2, I keep the same teacher, same 10-minute slot, same Global Success 6 topics, and control baseline scores with ANCOVA.",
+        exVi: "Để loại trừ các giải thích cạnh tranh giữa lớp 6/1 và 6/2, tôi giữ cùng giáo viên, cùng 10 phút đầu giờ, cùng chủ đề Global Success 6 và kiểm soát điểm đầu vào bằng ANCOVA."
+      },
+      {
+        en: "On Class 4 Slides 7, 10, and 13, Dr. Minh contrasted Probability vs. Non-probability sampling alongside True vs. Quasi-experiments, highlighting a key practical insight on Slide 13: 'High external validity means high feasibility' when working with intact authentic classrooms rather than artificial lab setups.",
+        vi: "Trên Slide 7, 10 và 13 Class 4, thầy đối chiếu Lấy mẫu xác suất/phi xác suất song song với Thực nghiệm thật/Bán thực nghiệm, và nhấn mạnh một câu rất đắt giá ở Slide 13: 'Độ giá trị ngoại tại cao đồng nghĩa với tính khả thi cao' khi làm trên lớp học nguyên vẹn có thật thay vì phòng thí nghiệm nhân tạo.",
+        exEn: "Quoting that trade-off at my December 27 defense explains why using two intact Grade 6 classes lowers lab-level internal control yet maximizes real-school feasibility.",
+        exVi: "Nêu rõ sự đánh đổi này ở buổi bảo vệ 27/12 giúp giải thích vì sao dùng hai lớp 6 nguyên vẹn tuy giảm kiểm soát kiểu phòng thí nghiệm nhưng tối đa hóa tính khả thi ở trường công."
+      }
+    ]
   },
 
   "c4-m3": {
@@ -256,7 +428,20 @@ window.LESSON_EN = Object.assign(window.LESSON_EN || {}, {
       "Factorial designs (such as 2x2) include two or more independent variables to test both main effects and interaction effects, as in Zalbidea (2017) crossing modality with task complexity."
     ],
     grade6En: "To minimize testing effects from memorizing pre-test items in my pretest-posttest comparison design, I use two parallel speaking test forms of matched difficulty (Form A at pre-test and Form B at post-test), each with 10 Global Success 6 questions ending with Robots (Unit 12).",
-    extra: []
+    extra: [
+      {
+        en: "On Class 4 Slide 11, Dr. Minh summarized 'The Experimental Blueprint' as a four-phase pipeline: Phase 1 (Abstract Construct -> Operationalization) -> Phase 2 (Design Choice: Random Exp vs. Intact Quasi) -> Phase 3 (Execution: Pretest — Treatment — Posttest) -> Phase 4 (Evaluation: balancing Internal vs. External Validity).",
+        vi: "Trên Slide 11 Class 4, thầy tóm tắt 'Bản thiết kế Thực nghiệm' thành dây chuyền 4 pha: Pha 1 (Khái niệm trừu tượng -> Thao tác hóa) -> Pha 2 (Chọn thiết kế: Ngẫu nhiên hay Lớp nguyên vẹn) -> Pha 3 (Thực thi: Tiền kiểm — Can thiệp — Hậu kiểm) -> Pha 4 (Đánh giá: cân bằng độ giá trị nội tại và ngoại tại).",
+        exEn: "Walking the committee through those four phases gives my Method presentation on Slides 6–10 a clean, textbook-aligned backbone.",
+        exVi: "Trình bày phần Method theo đúng 4 pha này giúp cụm Slide 6–10 của tôi có trục xương sống rõ ràng, khớp chuẩn bài giảng của thầy."
+      },
+      {
+        en: "On Class 4 Slides 15–16, Dr. Minh provided a complete Proposal Mapping Mindmap built around five core questions ('What is your RQ? Why study it? What has been written? What methods/tools? How do you plan to answer it?') and converted the six Abstract questions into future tense for proposal outlines.",
+        vi: "Trên Slide 15–16 Class 4, thầy cung cấp Sơ đồ tư duy lập dàn ý Đề cương xoay quanh 5 câu hỏi cốt lõi ('RQ là gì? Vì sao nghiên cứu? Đã có ai viết gì? Dùng phương pháp/công cụ nào? Kế hoạch triển khai ra sao?') và chuyển 6 câu hỏi Abstract sang thì tương lai cho bản đề cương.",
+        exEn: "Checking my 225-word abstract and 14 slides against those five mindmap questions ensures no required proposal branch is left out.",
+        exVi: "Đối chiếu bản abstract 225 từ và 14 slide với 5 câu hỏi sơ đồ tư duy này giúp bảo đảm không bỏ sót nhánh bắt buộc nào của đề cương."
+      }
+    ]
   },
 
   "c4-m4": {
@@ -268,7 +453,20 @@ window.LESSON_EN = Object.assign(window.LESSON_EN || {}, {
       "ANCOVA compares post-test scores across groups while statistically controlling for pre-test differences as a covariate, making it well suited for two intact classes."
     ],
     grade6En: "In my Grade 6 study, two independent raters score ~180 coded audio files using the 0–3 AS-unit rubric (with my colleague blind to class only, since Forms A and B differ, and my own potential voice recognition noted as a limitation), checking ICC (>= .75, Koo & Li, 2016) before entering the two-rater average into ANCOVA with effect sizes in JASP.",
-    extra: []
+    extra: [
+      {
+        en: "On Class 4 Slide 12, Dr. Minh used the four bullseye targets to distinguish reliability from validity visually: 'valid, not reliable' hits around the center with high random spread, 'reliable, not valid' clusters tightly off-center ('consistent, but measuring the wrong construct'), and 'both valid and reliable' clusters tightly right on the bullseye.",
+        vi: "Trên Slide 12 Class 4, thầy dùng hình 4 bia bắn cung để phân biệt trực quan độ tin cậy và độ giá trị: 'có giá trị nhưng không tin cậy' là tản mát quanh tâm do sai số ngẫu nhiên lớn; 'tin cậy nhưng không có giá trị' là chụm rất khít nhưng lệch hẳn tâm ('ổn định nhưng đo sai khái niệm'); còn đạt cả hai là chụm khít ngay hồng tâm.",
+        exEn: "Anchoring my 0–3 rubric in Foster et al.'s (2000) AS-unit aims at the bullseye (validity), while training two raters to reach ICC >= .75 keeps the shots tightly grouped (reliability).",
+        exVi: "Neo thang 0–3 vào AS-unit của Foster et al. (2000) giúp nhắm trúng hồng tâm (độ giá trị), còn tập huấn hai người chấm đạt ICC >= .75 giúp các phát bắn chụm khít (độ tin cậy)."
+      },
+      {
+        en: "During Class 4 discussions on statistical reporting, Dr. Minh emphasized never mistaking a non-significant pre-test p-value (p > .05) for proof that two intact classes are identical, which is why ANCOVA and effect sizes are preferable to simple post-test comparisons.",
+        vi: "Trong thảo luận thống kê ở Class 4, thầy nhấn mạnh không bao giờ được nhầm p > .05 ở bài tiền kiểm là bằng chứng chứng minh hai lớp nguyên vẹn tương đương hoàn toàn—đó là lý do nên dùng ANCOVA kèm cỡ hiệu ứng thay vì chỉ so điểm hậu kiểm đơn thuần.",
+        exEn: "Even if Classes 6/1 and 6/2 show p > .05 on Form A, I still include pre-test scores as a covariate in ANCOVA and report partial eta-squared.",
+        exVi: "Kể cả khi lớp 6/1 và 6/2 có p > .05 ở đề Form A, tôi vẫn đưa điểm tiền kiểm làm biến đồng biến trong ANCOVA và báo cáo partial eta-squared."
+      }
+    ]
   },
 
   "c4-m5": {
@@ -280,7 +478,20 @@ window.LESSON_EN = Object.assign(window.LESSON_EN || {}, {
       "At a Master's critique level, strengths include having a comparison group, pre-test, and shared instructor, while limitations include intact classes without individual randomization, potential practice effects from reusing the same writing prompt, and limited generalizability from 60 students at one university."
     ],
     grade6En: "Learning directly from Nguyen (2026), my Grade 6 proposal improves on the shared-prompt limitation by using parallel speaking Forms A and B, while clearly explaining my three theoretical pillars: Wood et al. (1976) scaffolding, Swain (1985) output, and DeKeyser (2007) skill acquisition.",
-    extra: []
+    extra: [
+      {
+        en: "On Class 4 Slide 14, Dr. Minh used Group I's assigned article—Nguyen (2026) on teaching Martin and White's (2005) SFL Appraisal framework to 60 Vietnamese university students over 12 weeks—as the worked example for identifying IV, DV, hypothesis, quasi-experimental type, and treatment structure.",
+        vi: "Trên Slide 14 Class 4, thầy lấy chính bài báo của Nhóm I—Nguyen (2026) dạy khung Appraisal của Martin & White (2005) cho 60 sinh viên đại học Việt Nam trong 12 tuần—làm ví dụ mẫu để cả lớp xác định biến độc lập, biến phụ thuộc, giả thuyết, loại bán thực nghiệm và cấu trúc can thiệp.",
+        exEn: "Leading the Group I session on Nguyen (2026) trained me to separate the analytical framework (AS-unit / Scaffolding) from the weekly classroom treatment (30 ten-minute sessions).",
+        exVi: "Trực tiếp dẫn thảo luận Nhóm I về bài Nguyen (2026) giúp tôi tách bạch rõ khung lý thuyết/phân tích với quy trình dạy can thiệp hằng tuần trên lớp."
+      },
+      {
+        en: "In the Group I discussion of Nguyen (2026), two methodological critiques stood out: only one expert coded the Appraisal tokens and the perception questionnaire went only to the experimental group, reminding us never to claim one group 'liked it more' without comparison data and always to interpret quasi-experiments cautiously.",
+        vi: "Trong phiên thảo luận Nhóm I về bài Nguyen (2026), hai điểm phản biện phương pháp nổi bật là chỉ có 1 chuyên gia đếm từ Appraisal và bảng hỏi cảm nhận chỉ phát cho nhóm thực nghiệm—nhắc chúng ta không bao giờ kết luận vượt dữ liệu và luôn đọc kết quả bán thực nghiệm thận trọng.",
+        exEn: "To avoid single-rater weakness in my Grade 6 study, both an English colleague and I independently score all 180 coded recordings and check ICC.",
+        exVi: "Để tránh điểm yếu chỉ một người chấm trong bài lớp 6, cả tôi và một đồng nghiệp tiếng Anh cùng chấm độc lập toàn bộ 180 băng ghi âm mã hóa và kiểm tra ICC."
+      }
+    ]
   },
 
   "c5-m1": {
